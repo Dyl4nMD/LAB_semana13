@@ -1,0 +1,15 @@
+C:\Users\Dylan\Desktop\LAB_semana13\bin\Debug\net10.0\LAB_semana13.exe
+C:\Users\Dylan\Desktop\LAB_semana13\bin\Debug\net10.0\LAB_semana13.deps.json
+C:\Users\Dylan\Desktop\LAB_semana13\bin\Debug\net10.0\LAB_semana13.runtimeconfig.json
+C:\Users\Dylan\Desktop\LAB_semana13\bin\Debug\net10.0\LAB_semana13.dll
+C:\Users\Dylan\Desktop\LAB_semana13\bin\Debug\net10.0\LAB_semana13.pdb
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.AssemblyInfoInputs.cache
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.AssemblyInfo.cs
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.csproj.CoreCompileInputs.cache
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.sourcelink.json
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.dll
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\refint\LAB_semana13.dll
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.pdb
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\LAB_semana13.genruntimeconfig.cache
+C:\Users\Dylan\Desktop\LAB_semana13\obj\Debug\net10.0\ref\LAB_semana13.dll
